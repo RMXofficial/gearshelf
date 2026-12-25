@@ -1,0 +1,27 @@
+.env.example
+  s_5e10eaa7830148::t_70d5b8d1f66427 1-11
+.gitignore
+  s_5e10eaa7830148::t_892136223a2d70 1-7
+LICENSE
+  s_5e10eaa7830148::t_235b98a1bc3c60 1-21
+package-lock.json
+  s_5e10eaa7830148::t_c33e4c244ae244 1-2828
+package.json
+  s_5e10eaa7830148::t_fff3cf1a830ae9 1-28
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "e6b19714575b8e74e06aeb5bc9bed196d1898366",
+  "prompts": {},
+  "sessions": {
+    "s_5e10eaa7830148": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a0dcc83e-13b2-41e0-b596-131e61667cc2",
+        "model": "claude-sonnet-5-6"
+      },
+      "human_author": "Boris Goshevski <94558903+RMXofficial@users.noreply.github.com>"
+    }
+  }
+}
