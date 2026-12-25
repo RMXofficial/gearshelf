@@ -1,0 +1,15 @@
+# Local demo: seeds public demo accounts, so it is bound to localhost only.
+services:
+  app:
+    build: .
+    command: sh -c "node server/dist/seed.js --if-empty && exec node server/dist/index.js"
+    environment:
+      SESSION_SECRET: ${SESSION_SECRET:?set SESSION_SECRET in .env or the shell}
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+    ports:
+      - "127.0.0.1:3001:3001"
+    volumes:
+      - data:/data
+
+volumes:
+  data:

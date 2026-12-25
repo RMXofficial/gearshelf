@@ -1,0 +1,22 @@
+[
+  { "text": "I need to film a wedding next Sat-Sun", "items": ["Mirrorless camera"], "dates": ["2026-03-07", "2026-03-08"] },
+  { "text": "Looking for aerial footage of our vineyard on Friday", "items": ["Camera drone"], "dates": ["2026-03-06", "2026-03-06"] },
+  { "text": "Recording a two person podcast tomorrow", "items": ["Wireless lavalier mic kit"], "dates": ["2026-03-03", "2026-03-03"] },
+  { "text": "We want to watch a film outside in the garden this weekend", "items": ["Portable projector"], "dates": ["2026-03-07", "2026-03-08"] },
+  { "text": "Birthday party, need music to be loud enough for 40 people", "items": ["Portable PA speaker"], "dates": null },
+  { "text": "I have to put up shelves in my new flat", "items": ["Cordless hammer drill"], "dates": null },
+  { "text": "Refinishing an old oak table over 3 days starting tomorrow", "items": ["Orbital sander"], "dates": ["2026-03-03", "2026-03-05"] },
+  { "text": "The patio is green with moss and needs cleaning", "items": ["Pressure washer"], "dates": null },
+  { "text": "Going camping with three friends from 2026-05-01 to 2026-05-04", "items": ["Four-person tent"], "dates": ["2026-05-01", "2026-05-04"] },
+  { "text": "Shooting portraits indoors, the room is very dim", "items": ["Fast prime lens"], "dates": null },
+  { "text": "Filming a sit-down interview next week", "items": ["Mirrorless camera", "Wireless lavalier mic kit"], "dates": ["2026-03-09", "2026-03-13"] },
+  { "text": "I want to check the gutters without climbing a ladder", "items": ["Camera drone"], "dates": null },
+  { "text": "Client presentation on Thursday, the meeting room has no screen", "items": ["Portable projector"], "dates": ["2026-03-05", "2026-03-05"] },
+  { "text": "My timelapse keeps shaking, I need something steady", "items": ["Video tripod"], "dates": null },
+  { "text": "Two nights in the mountains, somewhere dry to sleep", "items": ["Four-person tent"], "dates": null },
+  { "text": "Need to hang a TV on a concrete wall today", "items": ["Cordless hammer drill"], "dates": ["2026-03-02", "2026-03-02"] },
+  { "text": "Product shots for my online store look too dark", "items": ["LED light panel kit"], "dates": null },
+  { "text": "Making an announcement at the school sports day on Saturday", "items": ["Portable PA speaker"], "dates": ["2026-03-07", "2026-03-07"] },
+  { "text": "Do you rent kayaks?", "items": [], "dates": null },
+  { "text": "I need a wedding dress", "items": [], "dates": null }
+]

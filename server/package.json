@@ -1,0 +1,27 @@
+{
+  "name": "@gearshelf/server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch --env-file-if-exists=../.env src/index.ts",
+    "seed": "tsx --env-file-if-exists=../.env src/seed.ts",
+    "test": "tsx --test test/*.test.ts",
+    "eval": "tsx --env-file-if-exists=../.env evals/run.ts",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "build": "tsc -p tsconfig.build.json",
+    "start": "node --env-file-if-exists=../.env dist/index.js"
+  },
+  "devDependencies": {
+    "@gearshelf/shared": "^1.0.0",
+    "@types/node": "^22.20.8",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.25.0",
+    "@fastify/static": "^11.0.0",
+    "fastify": "^5.12.10",
+    "zod": "^4.6.7"
+  }
+}
